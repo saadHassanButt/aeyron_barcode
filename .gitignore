@@ -16,5 +16,3 @@ env/
 .DS_Store
 Thumbs.db
 
-# Output folders (optional)
-results/

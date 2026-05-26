@@ -1,0 +1,2095 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-26T04:14:11.378830",
+    "input_directory": "cropped",
+    "output_directory": "corrected",
+    "total_images": 82
+  },
+  "summary": {
+    "total_images": 82,
+    "successfully_decoded": 81,
+    "decode_success_rate": "98.8%",
+    "failed_decode": 1,
+    "errors": 0,
+    "orientation_stats": {
+      "already_upright": 17,
+      "needed_rotation": 65,
+      "needed_180_flip": 32,
+      "needed_fallback_rotation": 0
+    },
+    "orientation_methods_used": {
+      "vertical_structure": 82
+    },
+    "decode_strategies_used": {
+      "original": 81
+    },
+    "barcode_types_found": {
+      "CODE128": 45,
+      "EAN8": 19,
+      "CODE39": 14,
+      "EAN13": 3
+    },
+    "avg_processing_time_ms": 1878.5,
+    "total_processing_time_ms": 154037.8,
+    "failures": [
+      {
+        "filename": "2_3.png",
+        "reason": "Could not decode barcode after trying all orientations and preprocessing strategies",
+        "detected_angle": 141.63,
+        "method_used": "vertical_structure"
+      }
+    ]
+  },
+  "results": [
+    {
+      "filename": "10_1.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 44.58,
+        "snapped_angle": 44.58,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 44.58,
+        "vertical_score": 2.139,
+        "text_below_score": 1.65
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "120-122-10",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 4696.2,
+      "image_size": "1814x1673",
+      "output_file": "10_1.png"
+    },
+    {
+      "filename": "10_2.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 56.67,
+        "snapped_angle": 56.67,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 56.67,
+        "vertical_score": 2.307,
+        "text_below_score": 1.952
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "12349012",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2503.7,
+      "image_size": "1294x1130",
+      "output_file": "10_2.png"
+    },
+    {
+      "filename": "10_3.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -47.49,
+        "snapped_angle": -47.49,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": -47.49,
+        "vertical_score": 2.074,
+        "text_below_score": 1.793
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE39",
+        "barcode_data": "ABC-1344",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 4009.5,
+      "image_size": "1503x1685",
+      "output_file": "10_3.png"
+    },
+    {
+      "filename": "10_4.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 32.99,
+        "snapped_angle": 32.99,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": 32.99,
+        "vertical_score": 1.978,
+        "text_below_score": 2.136
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN13",
+        "barcode_data": "9027385325611",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2930.0,
+      "image_size": "1540x1205",
+      "output_file": "10_4.png"
+    },
+    {
+      "filename": "11_1.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 44.58,
+        "snapped_angle": 44.58,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 44.58,
+        "vertical_score": 2.139,
+        "text_below_score": 1.65
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "120-122-10",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 4882.2,
+      "image_size": "1814x1673",
+      "output_file": "11_1.png"
+    },
+    {
+      "filename": "11_2.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 56.67,
+        "snapped_angle": 56.67,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 56.67,
+        "vertical_score": 2.307,
+        "text_below_score": 1.952
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "12349012",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2347.7,
+      "image_size": "1294x1130",
+      "output_file": "11_2.png"
+    },
+    {
+      "filename": "11_3.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -47.49,
+        "snapped_angle": -47.49,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": -47.49,
+        "vertical_score": 2.074,
+        "text_below_score": 1.793
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE39",
+        "barcode_data": "ABC-1344",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 3802.5,
+      "image_size": "1503x1685",
+      "output_file": "11_3.png"
+    },
+    {
+      "filename": "11_4.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 32.99,
+        "snapped_angle": 32.99,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": 32.99,
+        "vertical_score": 1.978,
+        "text_below_score": 2.136
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN13",
+        "barcode_data": "9027385325611",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2982.6,
+      "image_size": "1540x1205",
+      "output_file": "11_4.png"
+    },
+    {
+      "filename": "12_1.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 30.3,
+        "snapped_angle": 30.3,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 30.3,
+        "vertical_score": 2.273,
+        "text_below_score": 5.041
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN13",
+        "barcode_data": "1627381379625",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1738.9,
+      "image_size": "1153x947",
+      "output_file": "12_1.png"
+    },
+    {
+      "filename": "12_2.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -27.040000915527344,
+        "snapped_angle": -27.040000915527344,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": -27.040000915527344,
+        "vertical_score": 2.426,
+        "text_below_score": 3.524
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "10675847",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1740.6,
+      "image_size": "1066x1043",
+      "output_file": "12_2.png"
+    },
+    {
+      "filename": "12_3.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 34.81,
+        "snapped_angle": 34.81,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 34.81,
+        "vertical_score": 2.678,
+        "text_below_score": 1.89
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "120-124-30",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1756.3,
+      "image_size": "1131x961",
+      "output_file": "12_3.png"
+    },
+    {
+      "filename": "12_4.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -45.62,
+        "snapped_angle": -45.62,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": -45.62,
+        "vertical_score": 3.512,
+        "text_below_score": 1.361
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE39",
+        "barcode_data": "120-1244",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1571.4,
+      "image_size": "939x931",
+      "output_file": "12_4.png"
+    },
+    {
+      "filename": "12_5.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 0.0,
+        "snapped_angle": 0.0,
+        "method": "vertical_structure",
+        "was_already_upright": true,
+        "was_flipped_180": false,
+        "final_rotation_applied": 0.0,
+        "vertical_score": 3.864,
+        "text_below_score": 1.9
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "120-122-30",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 946.9,
+      "image_size": "982x778",
+      "output_file": "12_5.png"
+    },
+    {
+      "filename": "12_6.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -0.08,
+        "snapped_angle": -0.08,
+        "method": "vertical_structure",
+        "was_already_upright": true,
+        "was_flipped_180": true,
+        "final_rotation_applied": -0.08,
+        "vertical_score": 3.188,
+        "text_below_score": 3.825
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "45627392",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 619.0,
+      "image_size": "702x642",
+      "output_file": "12_6.png"
+    },
+    {
+      "filename": "12_7.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 0.0,
+        "snapped_angle": 0.0,
+        "method": "vertical_structure",
+        "was_already_upright": true,
+        "was_flipped_180": false,
+        "final_rotation_applied": 0.0,
+        "vertical_score": 3.116,
+        "text_below_score": 2.665
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "23786011",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 699.3,
+      "image_size": "771x686",
+      "output_file": "12_7.png"
+    },
+    {
+      "filename": "13_1.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -25.96,
+        "snapped_angle": -25.96,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": -25.96,
+        "vertical_score": 2.019,
+        "text_below_score": 2.471
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "10675847",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2816.3,
+      "image_size": "1342x1448",
+      "output_file": "13_1.png"
+    },
+    {
+      "filename": "13_2.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 133.8300018310547,
+        "snapped_angle": 133.8300018310547,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": 133.8300018310547,
+        "vertical_score": 2.795,
+        "text_below_score": 1.468
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE39",
+        "barcode_data": "120-1244",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 3271.1,
+      "image_size": "1526x1454",
+      "output_file": "13_2.png"
+    },
+    {
+      "filename": "13_3.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 0.0,
+        "snapped_angle": 0.0,
+        "method": "vertical_structure",
+        "was_already_upright": true,
+        "was_flipped_180": false,
+        "final_rotation_applied": 0.0,
+        "vertical_score": 3.118,
+        "text_below_score": 1.823
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "120-122-30",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1431.8,
+      "image_size": "1363x841",
+      "output_file": "13_3.png"
+    },
+    {
+      "filename": "13_4.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 0.0,
+        "snapped_angle": 0.0,
+        "method": "vertical_structure",
+        "was_already_upright": true,
+        "was_flipped_180": false,
+        "final_rotation_applied": 0.0,
+        "vertical_score": 2.606,
+        "text_below_score": 2.094
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "23786011",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1258.1,
+      "image_size": "1125x853",
+      "output_file": "13_4.png"
+    },
+    {
+      "filename": "14_1.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 0.0,
+        "snapped_angle": 0.0,
+        "method": "vertical_structure",
+        "was_already_upright": true,
+        "was_flipped_180": false,
+        "final_rotation_applied": 0.0,
+        "vertical_score": 3.287,
+        "text_below_score": 1.74
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE39",
+        "barcode_data": "130-1344",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1851.0,
+      "image_size": "1552x943",
+      "output_file": "14_1.png"
+    },
+    {
+      "filename": "14_2.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -75.41999816894531,
+        "snapped_angle": -75.41999816894531,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": -75.41999816894531,
+        "vertical_score": 2.208,
+        "text_below_score": 1.641
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01000001",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2905.0,
+      "image_size": "1648x1395",
+      "output_file": "14_2.png"
+    },
+    {
+      "filename": "14_3.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 45.71,
+        "snapped_angle": 45.71,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 45.71,
+        "vertical_score": 2.545,
+        "text_below_score": 3.475
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE39",
+        "barcode_data": "130-1234",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 3625.1,
+      "image_size": "1541x1525",
+      "output_file": "14_3.png"
+    },
+    {
+      "filename": "14_4.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 132.92,
+        "snapped_angle": 132.92,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": 132.92,
+        "vertical_score": 2.265,
+        "text_below_score": 2.629
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "10231272",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2435.5,
+      "image_size": "1330x1111",
+      "output_file": "14_4.png"
+    },
+    {
+      "filename": "15_1.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 36.67,
+        "snapped_angle": 36.67,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": 36.67,
+        "vertical_score": 2.385,
+        "text_below_score": 3.938
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "12345878",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2117.9,
+      "image_size": "1102x1103",
+      "output_file": "15_1.png"
+    },
+    {
+      "filename": "15_2.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -54.04,
+        "snapped_angle": -54.04,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": -54.04,
+        "vertical_score": 2.435,
+        "text_below_score": 1.661
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01101000",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2281.4,
+      "image_size": "1122x1258",
+      "output_file": "15_2.png"
+    },
+    {
+      "filename": "15_3.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 151.31,
+        "snapped_angle": 151.31,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 151.31,
+        "vertical_score": 2.319,
+        "text_below_score": 1.099
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "120-122-20",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2916.8,
+      "image_size": "1473x1345",
+      "output_file": "15_3.png"
+    },
+    {
+      "filename": "15_4.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 0.0,
+        "snapped_angle": 0.0,
+        "method": "vertical_structure",
+        "was_already_upright": true,
+        "was_flipped_180": false,
+        "final_rotation_applied": 0.0,
+        "vertical_score": 2.565,
+        "text_below_score": 2.59
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01100100",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1675.3,
+      "image_size": "1191x1135",
+      "output_file": "15_4.png"
+    },
+    {
+      "filename": "16_1.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 36.67,
+        "snapped_angle": 36.67,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": 36.67,
+        "vertical_score": 2.385,
+        "text_below_score": 3.938
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "12345878",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2061.1,
+      "image_size": "1102x1103",
+      "output_file": "16_1.png"
+    },
+    {
+      "filename": "16_2.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -54.04,
+        "snapped_angle": -54.04,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": -54.04,
+        "vertical_score": 2.435,
+        "text_below_score": 1.661
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01101000",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2354.7,
+      "image_size": "1122x1258",
+      "output_file": "16_2.png"
+    },
+    {
+      "filename": "16_3.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 151.31,
+        "snapped_angle": 151.31,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 151.31,
+        "vertical_score": 2.319,
+        "text_below_score": 1.099
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "120-122-20",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 3067.6,
+      "image_size": "1473x1345",
+      "output_file": "16_3.png"
+    },
+    {
+      "filename": "16_4.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 0.0,
+        "snapped_angle": 0.0,
+        "method": "vertical_structure",
+        "was_already_upright": true,
+        "was_flipped_180": false,
+        "final_rotation_applied": 0.0,
+        "vertical_score": 2.565,
+        "text_below_score": 2.59
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01100100",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1693.6,
+      "image_size": "1191x1135",
+      "output_file": "16_4.png"
+    },
+    {
+      "filename": "17_1.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 39.89,
+        "snapped_angle": 39.89,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": 39.89,
+        "vertical_score": 2.705,
+        "text_below_score": 4.393
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "12345878",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 830.8,
+      "image_size": "663x663",
+      "output_file": "17_1.png"
+    },
+    {
+      "filename": "17_10.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 134.86,
+        "snapped_angle": 134.86,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": 134.86,
+        "vertical_score": 2.578,
+        "text_below_score": 2.769
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "10231272",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 657.2,
+      "image_size": "545x623",
+      "output_file": "17_10.png"
+    },
+    {
+      "filename": "17_2.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -50.11,
+        "snapped_angle": -50.11,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": -50.11,
+        "vertical_score": 2.682,
+        "text_below_score": 2.265
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01101000",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 992.2,
+      "image_size": "656x820",
+      "output_file": "17_2.png"
+    },
+    {
+      "filename": "17_3.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 153.6199951171875,
+        "snapped_angle": 153.6199951171875,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": 153.6199951171875,
+        "vertical_score": 3.268,
+        "text_below_score": 1.497
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "120-122-20",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 992.5,
+      "image_size": "747x789",
+      "output_file": "17_3.png"
+    },
+    {
+      "filename": "17_4.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 0.0,
+        "snapped_angle": 0.0,
+        "method": "vertical_structure",
+        "was_already_upright": true,
+        "was_flipped_180": false,
+        "final_rotation_applied": 0.0,
+        "vertical_score": 2.894,
+        "text_below_score": 3.402
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01100100",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 736.1,
+      "image_size": "716x773",
+      "output_file": "17_4.png"
+    },
+    {
+      "filename": "17_5.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 0.0,
+        "snapped_angle": 0.0,
+        "method": "vertical_structure",
+        "was_already_upright": true,
+        "was_flipped_180": false,
+        "final_rotation_applied": 0.0,
+        "vertical_score": 4.177,
+        "text_below_score": 1.788
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE39",
+        "barcode_data": "130-1344",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 484.3,
+      "image_size": "731x466",
+      "output_file": "17_5.png"
+    },
+    {
+      "filename": "17_6.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 0.0,
+        "snapped_angle": 0.0,
+        "method": "vertical_structure",
+        "was_already_upright": true,
+        "was_flipped_180": false,
+        "final_rotation_applied": 0.0,
+        "vertical_score": 3.678,
+        "text_below_score": 3.885
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "10645239",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 304.6,
+      "image_size": "461x490",
+      "output_file": "17_6.png"
+    },
+    {
+      "filename": "17_7.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -72.68,
+        "snapped_angle": -72.68,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": -72.68,
+        "vertical_score": 2.618,
+        "text_below_score": 1.884
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01000001",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1047.3,
+      "image_size": "799x830",
+      "output_file": "17_7.png"
+    },
+    {
+      "filename": "17_8.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 46.59,
+        "snapped_angle": 46.59,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 46.59,
+        "vertical_score": 2.831,
+        "text_below_score": 1.095
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE39",
+        "barcode_data": "130-1234",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1121.6,
+      "image_size": "795x769",
+      "output_file": "17_8.png"
+    },
+    {
+      "filename": "17_9.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 0.0,
+        "snapped_angle": 0.0,
+        "method": "vertical_structure",
+        "was_already_upright": true,
+        "was_flipped_180": false,
+        "final_rotation_applied": 0.0,
+        "vertical_score": 3.08,
+        "text_below_score": 1.047
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "120-124-20",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 644.4,
+      "image_size": "793x577",
+      "output_file": "17_9.png"
+    },
+    {
+      "filename": "1_1.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -44.68000030517578,
+        "snapped_angle": -44.68000030517578,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": -44.68000030517578,
+        "vertical_score": 2.189,
+        "text_below_score": 1.866
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01101000",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 913.3,
+      "image_size": "660x763",
+      "output_file": "1_1.png"
+    },
+    {
+      "filename": "1_2.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 73.16,
+        "snapped_angle": 73.16,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": 73.16,
+        "vertical_score": 2.52,
+        "text_below_score": 1.215
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01100001",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 812.5,
+      "image_size": "702x767",
+      "output_file": "1_2.png"
+    },
+    {
+      "filename": "1_3.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -46.529998779296875,
+        "snapped_angle": -46.529998779296875,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": -46.529998779296875,
+        "vertical_score": 2.443,
+        "text_below_score": 2.812
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01110011",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 967.9,
+      "image_size": "657x701",
+      "output_file": "1_3.png"
+    },
+    {
+      "filename": "1_4.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 48.0,
+        "snapped_angle": 48.0,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": 48.0,
+        "vertical_score": 2.374,
+        "text_below_score": 1.736
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01110010",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 867.2,
+      "image_size": "665x711",
+      "output_file": "1_4.png"
+    },
+    {
+      "filename": "1_5.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -8.05,
+        "snapped_angle": -8.05,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": -8.05,
+        "vertical_score": 2.246,
+        "text_below_score": 1.129
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01001011",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 596.7,
+      "image_size": "651x638",
+      "output_file": "1_5.png"
+    },
+    {
+      "filename": "2_1.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 50.98,
+        "snapped_angle": 50.98,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": 50.98,
+        "vertical_score": 1.794,
+        "text_below_score": 1.39
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01110010",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2740.0,
+      "image_size": "1282x1266",
+      "output_file": "2_1.png"
+    },
+    {
+      "filename": "2_2.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -8.59,
+        "snapped_angle": -8.59,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": -8.59,
+        "vertical_score": 1.775,
+        "text_below_score": 1.045
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01001011",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2762.8,
+      "image_size": "1440x1414",
+      "output_file": "2_2.png"
+    },
+    {
+      "filename": "2_3.png",
+      "status": "decode_failed",
+      "orientation": {
+        "detected_angle": 141.63,
+        "snapped_angle": 141.63,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 141.63,
+        "vertical_score": 1.425,
+        "text_below_score": 1.003
+      },
+      "decoding": {
+        "success": false,
+        "barcode_type": null,
+        "barcode_data": null,
+        "decode_strategy": null,
+        "extra_rotation_needed": null
+      },
+      "error": "Could not decode barcode after trying all orientations and preprocessing strategies",
+      "processing_time_ms": 22998.5,
+      "image_size": "1177x787",
+      "output_file": "2_3.png"
+    },
+    {
+      "filename": "3_1.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -45.75,
+        "snapped_angle": -45.75,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": -45.75,
+        "vertical_score": 1.915,
+        "text_below_score": 2.2
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01110011",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2218.2,
+      "image_size": "1081x1204",
+      "output_file": "3_1.png"
+    },
+    {
+      "filename": "3_2.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 72.72,
+        "snapped_angle": 72.72,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": 72.72,
+        "vertical_score": 2.114,
+        "text_below_score": 1.407
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01100001",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2223.9,
+      "image_size": "1181x1176",
+      "output_file": "3_2.png"
+    },
+    {
+      "filename": "3_3.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -45.65,
+        "snapped_angle": -45.65,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": -45.65,
+        "vertical_score": 2.047,
+        "text_below_score": 1.226
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01101000",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1709.9,
+      "image_size": "963x1031",
+      "output_file": "3_3.png"
+    },
+    {
+      "filename": "4_1.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -45.97,
+        "snapped_angle": -45.97,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": -45.97,
+        "vertical_score": 2.164,
+        "text_below_score": 1.338
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01101000",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1748.8,
+      "image_size": "1008x1015",
+      "output_file": "4_1.png"
+    },
+    {
+      "filename": "4_2.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 0.0,
+        "snapped_angle": 0.0,
+        "method": "vertical_structure",
+        "was_already_upright": true,
+        "was_flipped_180": false,
+        "final_rotation_applied": 0.0,
+        "vertical_score": 2.194,
+        "text_below_score": 1.231
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01001011",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1202.0,
+      "image_size": "927x965",
+      "output_file": "4_2.png"
+    },
+    {
+      "filename": "4_3.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 77.16999816894531,
+        "snapped_angle": 77.16999816894531,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 77.16999816894531,
+        "vertical_score": 1.806,
+        "text_below_score": 1.412
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01100001",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1557.9,
+      "image_size": "1058x1059",
+      "output_file": "4_3.png"
+    },
+    {
+      "filename": "5_1.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -43.630001068115234,
+        "snapped_angle": -43.630001068115234,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": -43.630001068115234,
+        "vertical_score": 2.444,
+        "text_below_score": 2.773
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01101000",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 270.4,
+      "image_size": "362x409",
+      "output_file": "5_1.png"
+    },
+    {
+      "filename": "5_2.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 76.27,
+        "snapped_angle": 76.27,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": 76.27,
+        "vertical_score": 2.637,
+        "text_below_score": 2.361
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01100001",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 197.0,
+      "image_size": "386x389",
+      "output_file": "5_2.png"
+    },
+    {
+      "filename": "5_3.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -45.88,
+        "snapped_angle": -45.88,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": -45.88,
+        "vertical_score": 2.299,
+        "text_below_score": 4.143
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01110011",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 254.9,
+      "image_size": "365x389",
+      "output_file": "5_3.png"
+    },
+    {
+      "filename": "5_4.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 50.36000061035156,
+        "snapped_angle": 50.36000061035156,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 50.36000061035156,
+        "vertical_score": 2.515,
+        "text_below_score": 2.191
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01110010",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 312.2,
+      "image_size": "411x407",
+      "output_file": "5_4.png"
+    },
+    {
+      "filename": "5_5.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 0.0,
+        "snapped_angle": 0.0,
+        "method": "vertical_structure",
+        "was_already_upright": true,
+        "was_flipped_180": false,
+        "final_rotation_applied": 0.0,
+        "vertical_score": 2.653,
+        "text_below_score": 1.185
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01001011",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 210.8,
+      "image_size": "387x387",
+      "output_file": "5_5.png"
+    },
+    {
+      "filename": "6_1.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -35.87,
+        "snapped_angle": -35.87,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": -35.87,
+        "vertical_score": 2.304,
+        "text_below_score": 2.67
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01101000",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 539.0,
+      "image_size": "493x571",
+      "output_file": "6_1.png"
+    },
+    {
+      "filename": "6_2.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 78.62,
+        "snapped_angle": 78.62,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": 78.62,
+        "vertical_score": 2.891,
+        "text_below_score": 2.192
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01100001",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 378.8,
+      "image_size": "501x506",
+      "output_file": "6_2.png"
+    },
+    {
+      "filename": "6_3.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -46.68,
+        "snapped_angle": -46.68,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": -46.68,
+        "vertical_score": 2.565,
+        "text_below_score": 3.817
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01110011",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 488.3,
+      "image_size": "506x509",
+      "output_file": "6_3.png"
+    },
+    {
+      "filename": "6_4.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 50.04999923706055,
+        "snapped_angle": 50.04999923706055,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 50.04999923706055,
+        "vertical_score": 2.592,
+        "text_below_score": 2.355
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01110010",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 547.0,
+      "image_size": "546x546",
+      "output_file": "6_4.png"
+    },
+    {
+      "filename": "6_5.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 0.0,
+        "snapped_angle": 0.0,
+        "method": "vertical_structure",
+        "was_already_upright": true,
+        "was_flipped_180": false,
+        "final_rotation_applied": 0.0,
+        "vertical_score": 2.394,
+        "text_below_score": 1.66
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01001011",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 417.6,
+      "image_size": "539x537",
+      "output_file": "6_5.png"
+    },
+    {
+      "filename": "7_1.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -49.59,
+        "snapped_angle": -49.59,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": -49.59,
+        "vertical_score": 2.085,
+        "text_below_score": 1.21
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01101000",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1161.1,
+      "image_size": "801x806",
+      "output_file": "7_1.png"
+    },
+    {
+      "filename": "7_2.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 73.43,
+        "snapped_angle": 73.43,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": 73.43,
+        "vertical_score": 2.357,
+        "text_below_score": 1.844
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01100001",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1106.5,
+      "image_size": "842x839",
+      "output_file": "7_2.png"
+    },
+    {
+      "filename": "7_3.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -44.36,
+        "snapped_angle": -44.36,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": -44.36,
+        "vertical_score": 2.26,
+        "text_below_score": 2.18
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01110011",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1189.6,
+      "image_size": "806x819",
+      "output_file": "7_3.png"
+    },
+    {
+      "filename": "7_4.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 45.209999084472656,
+        "snapped_angle": 45.209999084472656,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 45.209999084472656,
+        "vertical_score": 2.374,
+        "text_below_score": 1.625
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01110010",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 956.7,
+      "image_size": "715x718",
+      "output_file": "7_4.png"
+    },
+    {
+      "filename": "7_5.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -8.5,
+        "snapped_angle": -8.5,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": -8.5,
+        "vertical_score": 2.579,
+        "text_below_score": 1.309
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE128",
+        "barcode_data": "01001011",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 602.3,
+      "image_size": "648x647",
+      "output_file": "7_5.png"
+    },
+    {
+      "filename": "8_1.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 154.99000549316406,
+        "snapped_angle": 154.99000549316406,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": 154.99000549316406,
+        "vertical_score": 1.859,
+        "text_below_score": 1.25
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE39",
+        "barcode_data": "130-1244",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1717.0,
+      "image_size": "1125x983",
+      "output_file": "8_1.png"
+    },
+    {
+      "filename": "8_2.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 60.18000030517578,
+        "snapped_angle": 60.18000030517578,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 60.18000030517578,
+        "vertical_score": 1.8,
+        "text_below_score": 1.099
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE39",
+        "barcode_data": "ABC-1344",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2711.5,
+      "image_size": "1520x1168",
+      "output_file": "8_2.png"
+    },
+    {
+      "filename": "8_3.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -45.19,
+        "snapped_angle": -45.19,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": -45.19,
+        "vertical_score": 1.762,
+        "text_below_score": 3.018
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "12345878",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1334.8,
+      "image_size": "863x844",
+      "output_file": "8_3.png"
+    },
+    {
+      "filename": "8_4.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 39.41999816894531,
+        "snapped_angle": 39.41999816894531,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 39.41999816894531,
+        "vertical_score": 1.893,
+        "text_below_score": 1.463
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE39",
+        "barcode_data": "130-1344",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1949.1,
+      "image_size": "1253x986",
+      "output_file": "8_4.png"
+    },
+    {
+      "filename": "8_5.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -152.6300048828125,
+        "snapped_angle": -152.6300048828125,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": -152.6300048828125,
+        "vertical_score": 1.733,
+        "text_below_score": 2.368
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "12349012",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1166.2,
+      "image_size": "910x767",
+      "output_file": "8_5.png"
+    },
+    {
+      "filename": "8_6.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 0.0,
+        "snapped_angle": 0.0,
+        "method": "vertical_structure",
+        "was_already_upright": true,
+        "was_flipped_180": false,
+        "final_rotation_applied": 0.0,
+        "vertical_score": 1.974,
+        "text_below_score": 2.515
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "12348879",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 525.1,
+      "image_size": "731x541",
+      "output_file": "8_6.png"
+    },
+    {
+      "filename": "9_1.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 154.99000549316406,
+        "snapped_angle": 154.99000549316406,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": 154.99000549316406,
+        "vertical_score": 1.859,
+        "text_below_score": 1.25
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE39",
+        "barcode_data": "130-1244",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1670.8,
+      "image_size": "1125x983",
+      "output_file": "9_1.png"
+    },
+    {
+      "filename": "9_2.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 60.18000030517578,
+        "snapped_angle": 60.18000030517578,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 60.18000030517578,
+        "vertical_score": 1.8,
+        "text_below_score": 1.099
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE39",
+        "barcode_data": "ABC-1344",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2685.5,
+      "image_size": "1520x1168",
+      "output_file": "9_2.png"
+    },
+    {
+      "filename": "9_3.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -45.19,
+        "snapped_angle": -45.19,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": -45.19,
+        "vertical_score": 1.762,
+        "text_below_score": 3.018
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "12345878",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1360.8,
+      "image_size": "863x844",
+      "output_file": "9_3.png"
+    },
+    {
+      "filename": "9_4.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 39.41999816894531,
+        "snapped_angle": 39.41999816894531,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": false,
+        "final_rotation_applied": 39.41999816894531,
+        "vertical_score": 1.893,
+        "text_below_score": 1.463
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "CODE39",
+        "barcode_data": "130-1344",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 2116.0,
+      "image_size": "1253x986",
+      "output_file": "9_4.png"
+    },
+    {
+      "filename": "9_5.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": -152.6300048828125,
+        "snapped_angle": -152.6300048828125,
+        "method": "vertical_structure",
+        "was_already_upright": false,
+        "was_flipped_180": true,
+        "final_rotation_applied": -152.6300048828125,
+        "vertical_score": 1.733,
+        "text_below_score": 2.368
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "12349012",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 1302.4,
+      "image_size": "910x767",
+      "output_file": "9_5.png"
+    },
+    {
+      "filename": "9_6.png",
+      "status": "success",
+      "orientation": {
+        "detected_angle": 0.0,
+        "snapped_angle": 0.0,
+        "method": "vertical_structure",
+        "was_already_upright": true,
+        "was_flipped_180": false,
+        "final_rotation_applied": 0.0,
+        "vertical_score": 1.974,
+        "text_below_score": 2.515
+      },
+      "decoding": {
+        "success": true,
+        "barcode_type": "EAN8",
+        "barcode_data": "12348879",
+        "decode_strategy": "original",
+        "extra_rotation_needed": null
+      },
+      "error": null,
+      "processing_time_ms": 746.7,
+      "image_size": "731x541",
+      "output_file": "9_6.png"
+    }
+  ]
+}
